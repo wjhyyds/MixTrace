@@ -1,0 +1,35 @@
+# Python / OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.log
+
+# Large raw datasets, archives & cached case graphs (>100MB)
+Dataset/
+MixGuard-62A3.zip
+MixGuard-62A3/Dataset/
+MixGuard-62A3/dataset_linked/
+MixGuard-62A3/Report.zip
+MixGuard-62A3/Code/cases/
+
+# Large model checkpoints & intermediate outputs (6.1 GB)
+# Keep only lightweight 9-fold CV summary CSVs
+MixGuard-62A3/Code/outputs/*
+!MixGuard-62A3/Code/outputs/cv_9fold_seed17_gpu/
+MixGuard-62A3/Code/outputs/cv_9fold_seed17_gpu/*
+!MixGuard-62A3/Code/outputs/cv_9fold_seed17_gpu/*.csv
+!MixGuard-62A3/Code/outputs/cv9_mixguard_v2_seed17/
+MixGuard-62A3/Code/outputs/cv9_mixguard_v2_seed17/*
+!MixGuard-62A3/Code/outputs/cv9_mixguard_v2_seed17/*.csv
+
+# Third-party reference papers & local draft backups
+papers/
+patent_draft/
+Breaking the Anonymity of Ethereum Mixing Services Using Graph Feature Learning.pdf
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.parquet

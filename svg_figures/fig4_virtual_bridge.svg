@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 405" width="1160" height="405">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1F1F1F"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2F5597"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#C55A11"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38761D"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#C0392B"/>
+    </marker>
+    <filter id="soft-shadow" x="-8%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="1.5" dy="2.2" stdDeviation="1.8" flood-color="#000000" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1160" height="405" fill="#FFFFFF"/>
+
+<rect x="16" y="18" width="278" height="348" rx="18" ry="18" fill="none" stroke="#222222" stroke-width="1.7" stroke-dasharray="9,5"/>
+<text x="155.0" y="387" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="bold" fill="#1F1F1F">局部初始子簇（跨池拓扑断崖）</text>
+<rect x="30" y="42" width="86" height="178" rx="12" ry="12" fill="#F4F8FD" stroke="#2F5597" stroke-width="1.7" stroke-dasharray="5,4"/>
+<text x="73" y="60" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="bold" fill="#0A4C96">存款簇 <tspan font-style="italic">C</tspan><tspan dy="3.5" font-size="76%">a</tspan><tspan dy="-3.5" font-size="100%"> </tspan></text>
+<circle cx="73" cy="92" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="73" cy="134" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="73" cy="176" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<line x1="73" y1="103" x2="73" y2="123" stroke="#333333" stroke-width="1.2"/>
+<line x1="73" y1="145" x2="73" y2="165" stroke="#333333" stroke-width="1.2"/>
+<text x="73" y="206" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="11.5" fill="#0A4C96"><tspan font-style="italic" text-decoration="overline">p</tspan><tspan dy="3.5" font-size="75%">a</tspan><tspan dy="-3.5" font-size="100%"> = 0.88</tspan></text>
+<g>
+  <path d="M 138 66 Q 138 62 142 62 L 155.52 62 L 164.52 71 L 164.52 90.75999999999999 Q 164.52 94.75999999999999 160.52 94.75999999999999 L 142 94.75999999999999 Q 138 94.75999999999999 138 90.75999999999999 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2.0"/>
+  <polyline points="155.52,62 155.52,71 164.52,71" fill="none" stroke="#111111" stroke-width="1.8"/>
+  <line x1="142.68" y1="71.36" x2="155.16000000000003" y2="71.36" stroke="#111111" stroke-width="2.0"/>
+  <line x1="142.68" y1="77.6" x2="159.84" y2="77.6" stroke="#111111" stroke-width="2.0"/>
+  <line x1="142.68" y1="83.84" x2="159.84" y2="83.84" stroke="#111111" stroke-width="2.0"/>
+  <circle cx="148.0776" cy="85.5872" r="7.800000000000001" fill="none" stroke="#6EE7B7" stroke-width="3.2760000000000002"/>
+  <path d="M 140.27759999999998 85.5872 A 7.800000000000001 7.800000000000001 0 0 1 151.9776 78.9572" fill="none" stroke="#34D399" stroke-width="1.9500000000000002"/>
+  <text x="151.26" y="107.75999999999999" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="10.5" fill="#111111">10 ETH</text>
+</g>
+<g>
+  <path d="M 138 140 Q 138 136 142 136 L 155.52 136 L 164.52 145 L 164.52 164.76 Q 164.52 168.76 160.52 168.76 L 142 168.76 Q 138 168.76 138 164.76 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2.0"/>
+  <polyline points="155.52,136 155.52,145 164.52,145" fill="none" stroke="#111111" stroke-width="1.8"/>
+  <line x1="142.68" y1="145.36" x2="155.16000000000003" y2="145.36" stroke="#111111" stroke-width="2.0"/>
+  <line x1="142.68" y1="151.6" x2="159.84" y2="151.6" stroke="#111111" stroke-width="2.0"/>
+  <line x1="142.68" y1="157.84" x2="159.84" y2="157.84" stroke="#111111" stroke-width="2.0"/>
+  <circle cx="148.0776" cy="159.5872" r="7.800000000000001" fill="none" stroke="#6EE7B7" stroke-width="3.2760000000000002"/>
+  <path d="M 140.27759999999998 159.5872 A 7.800000000000001 7.800000000000001 0 0 1 151.9776 152.9572" fill="none" stroke="#34D399" stroke-width="1.9500000000000002"/>
+  <text x="151.26" y="181.76" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="10.5" fill="#111111">100 ETH</text>
+</g>
+<text x="152" y="212" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#C0392B">零知识隔离</text>
+<polyline points="90,110 132,88" fill="none" stroke="#555555" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<polyline points="172,88 206,110" fill="none" stroke="#555555" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<polyline points="90,160 132,158" fill="none" stroke="#555555" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<polyline points="172,158 206,160" fill="none" stroke="#555555" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<rect x="194" y="42" width="86" height="178" rx="12" ry="12" fill="#F4F8FD" stroke="#2F5597" stroke-width="1.7" stroke-dasharray="5,4"/>
+<text x="237" y="60" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="bold" fill="#0A4C96">提款簇 <tspan font-style="italic">C</tspan><tspan dy="3.5" font-size="76%">b</tspan><tspan dy="-3.5" font-size="100%"> </tspan></text>
+<circle cx="237" cy="92" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="237" cy="134" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="237" cy="176" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<line x1="237" y1="103" x2="237" y2="123" stroke="#333333" stroke-width="1.2"/>
+<line x1="237" y1="145" x2="237" y2="165" stroke="#333333" stroke-width="1.2"/>
+<text x="237" y="206" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="11.5" fill="#0A4C96"><tspan font-style="italic" text-decoration="overline">p</tspan><tspan dy="3.5" font-size="75%">b</tspan><tspan dy="-3.5" font-size="100%"> = 0.84</tspan></text>
+<rect x="52" y="248" width="206" height="88" rx="12" ry="12" fill="#F8F9F9" stroke="#7F8C8D" stroke-width="1.7" stroke-dasharray="4,4"/>
+<circle cx="90" cy="288" r="11" fill="#EAECEE" stroke="#7F8C8D" stroke-width="1.2"/>
+<circle cx="128" cy="288" r="11" fill="#EAECEE" stroke="#7F8C8D" stroke-width="1.2"/>
+<line x1="101" y1="288" x2="117" y2="288" stroke="#7F8C8D" stroke-width="1.2"/>
+<text x="198" y="283" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#555555">良性高频巨鲸簇</text>
+<text x="198" y="304" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="11.2" fill="#C0392B"><tspan font-style="italic" text-decoration="overline">p</tspan><tspan dy="3.5" font-size="75%">w</tspan><tspan dy="-3.5" font-size="100%"> = 0.12</tspan></text>
+<rect x="334" y="18" width="502" height="348" rx="18" ry="18" fill="none" stroke="#222222" stroke-width="1.7" stroke-dasharray="9,5"/>
+<text x="585.0" y="387" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="bold" fill="#1F1F1F">解耦双分支亲和度评估与可疑度护栏</text>
+<rect x="354" y="38" width="462" height="108" rx="14" ry="14" fill="none" stroke="#2F5597" stroke-width="1.7" stroke-dasharray="9,5"/>
+<rect x="372" y="25" width="195.8" height="26" rx="6" fill="#FFFFFF" stroke="#2F5597" stroke-width="1.3"/>
+<text x="469.9" y="43" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="bold" fill="#0A4C96">Branch 1：同源局部真实边对</text>
+<polyline points="294,92 352,92" fill="none" stroke="#2F5597" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="374" y="78" width="216" height="26" fill="#DAE8FC" stroke="#222222" stroke-width="1.3"/>
+<text x="401.0" y="92.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#111111">kNN边</text>
+<line x1="428" y1="78" x2="428" y2="104" stroke="#222222" stroke-width="1.0"/>
+<text x="455.0" y="92.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#111111">共享中继</text>
+<line x1="482" y1="78" x2="482" y2="104" stroke="#222222" stroke-width="1.0"/>
+<text x="509.0" y="92.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#111111">同池窗</text>
+<line x1="536" y1="78" x2="536" y2="104" stroke="#222222" stroke-width="1.0"/>
+<text x="563.0" y="92.0" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="11" fill="#111111">cos(z)</text>
+<g filter="url(#soft-shadow)">
+  <polygon points="624,66 632,60.24 730,60.24 722,66" fill="#EDF4FE" stroke="#6C8EBF" stroke-width="1.1" stroke-linejoin="round"/>
+  <polygon points="722,66 730,60.24 730,106.24 722,112" fill="#B1CCF0" stroke="#6C8EBF" stroke-width="1.1" stroke-linejoin="round"/>
+  <rect x="624" y="66" width="98" height="46" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.2"/>
+</g>
+<text x="673.0" y="90.0" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="14" font-weight="bold" fill="#111111">LightGBM</text>
+<polyline points="590,91 622,91" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="774" cy="91" r="16" fill="#EDF4FE" stroke="#2F5597" stroke-width="1.3"/>
+<text x="774" y="92" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="14" font-weight="bold" fill="#111111"><tspan font-style="italic">s</tspan><tspan dy="3.5" font-size="76%">1</tspan><tspan dy="-3.5" font-size="100%"> </tspan></text>
+<text x="774" y="122" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.2" fill="#222222"><tspan font-style="italic">s</tspan><tspan dy="3.5" font-size="76%">real</tspan><tspan dy="-3.5" font-size="100%"> </tspan></text>
+<polyline points="730,91 756,91" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="354" y="168" width="462" height="180" rx="14" ry="14" fill="none" stroke="#C55A11" stroke-width="1.7" stroke-dasharray="9,5"/>
+<rect x="372" y="155" width="208.1" height="26" rx="6" fill="#FFFFFF" stroke="#C55A11" stroke-width="1.3"/>
+<text x="476.0" y="173" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="bold" fill="#9C4100">Branch 2：跨混币虚拟桥梁分支</text>
+<polyline points="294,215 352,215" fill="none" stroke="#C55A11" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-orange)"/>
+<rect x="370" y="200" width="330" height="28" fill="#FFE6CC" stroke="#222222" stroke-width="1.3"/>
+<text x="403.0" y="215.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#111111">Δt因果</text>
+<line x1="436" y1="200" x2="436" y2="228" stroke="#222222" stroke-width="1.0"/>
+<text x="469.0" y="215.0" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="10.8" fill="#111111">14d/24h FIFO</text>
+<line x1="502" y1="200" x2="502" y2="228" stroke="#222222" stroke-width="1.0"/>
+<text x="535.0" y="215.0" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="10.8" fill="#111111">Pool cos</text>
+<line x1="568" y1="200" x2="568" y2="228" stroke="#222222" stroke-width="1.0"/>
+<text x="601.0" y="215.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#111111">金额守恒</text>
+<line x1="634" y1="200" x2="634" y2="228" stroke="#222222" stroke-width="1.0"/>
+<text x="667.0" y="215.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#111111">Top3亲和</text>
+<path d="M 372 231 Q 372 235.4 381 235.4 L 527.0 235.4 Q 535.0 235.4 535.0 239 Q 535.0 235.4 543.0 235.4 L 689 235.4 Q 698 235.4 698 231" fill="none" stroke="#1F1F1F" stroke-width="1.4"/>
+<text x="535.0" y="253" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="bold" fill="#111111">12 dims 跨池桥梁特征</text>
+<g filter="url(#soft-shadow)">
+  <polygon points="396,286 403,280.96 609,280.96 602,286" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.1" stroke-linejoin="round"/>
+  <polygon points="602,286 609,280.96 609,324.96 602,330" fill="#F1948A" stroke="#C0392B" stroke-width="1.1" stroke-linejoin="round"/>
+  <rect x="396" y="286" width="206" height="44" fill="#FADBD8" stroke="#C0392B" stroke-width="1.2"/>
+</g>
+<text x="499.0" y="302.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="bold" fill="#111111">可疑度护栏 Gate</text>
+<text x="499.0" y="322.0" text-anchor="middle" dominant-baseline="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#222222">min(<tspan font-style="italic" text-decoration="overline">p</tspan><tspan dy="3.5" font-size="75%"></tspan><tspan dy="-3.5" font-size="100%"></tspan>) ≥ 0.50, |Δ<tspan font-style="italic" text-decoration="overline">p</tspan><tspan dy="3.5" font-size="75%"></tspan><tspan dy="-3.5" font-size="100%"></tspan>| ≤ 0.35</text>
+<polyline points="258,298 392,308" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6,4" marker-end="url(#arrow-red)"/>
+<rect x="294" y="278" width="56" height="16" fill="#FFFFFF"/>
+<text x="318" y="290" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="bold" fill="#C0392B">✕ 拦截误连</text>
+<circle cx="774" cy="214" r="14.5" fill="#FFFFFF" stroke="#444444" stroke-width="1.3"/>
+<text x="774" y="215" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="17.5" font-weight="bold" fill="#111111">L</text>
+<polyline points="700,214 758,214" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="774" cy="268" r="15.5" fill="#FFF4E8" stroke="#D79B00" stroke-width="1.3"/>
+<text x="774" y="269" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="16" font-weight="bold" fill="#111111">⊗</text>
+<text x="774" y="298.5" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.2" fill="#222222"><tspan font-style="italic">s</tspan><tspan dy="3.5" font-size="76%">bridge</tspan><tspan dy="-3.5" font-size="100%"> </tspan></text>
+<polyline points="774,229 774,250" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="610,308 732,308 732,268 756,268" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<polyline points="790,91 878,91 878,160" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="790,268 878,268 878,200" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="878" cy="180" r="17.5" fill="#E8F6DD" stroke="#38761D" stroke-width="1.3"/>
+<text x="878" y="181" text-anchor="middle" dominant-baseline="middle" font-family="'Times New Roman', Times, serif" font-size="18" font-weight="bold" fill="#111111">⊕</text>
+<rect x="844" y="204" width="68" height="16" rx="3" fill="#FFFFFF"/>
+<text x="878" y="216" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#275317">并查集归并</text>
+<rect x="926" y="18" width="218" height="348" rx="18" ry="18" fill="none" stroke="#222222" stroke-width="1.7" stroke-dasharray="9,5"/>
+<text x="1035.0" y="387" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="bold" fill="#1F1F1F">案件级团伙还原结果</text>
+<polyline points="896,180 924,180" fill="none" stroke="#38761D" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+<rect x="944" y="42" width="182" height="188" rx="16" ry="16" fill="#F2FBF4" stroke="#38761D" stroke-width="1.7" stroke-dasharray="6,4"/>
+<text x="1035" y="62" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="bold" fill="#275317">合并洗钱团伙 C*</text>
+<circle cx="982" cy="98" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="1088" cy="98" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="982" cy="142" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="1088" cy="142" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="982" cy="186" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<circle cx="1088" cy="186" r="11" fill="#BACEEF" stroke="#2F5597" stroke-width="1.2"/>
+<line x1="982" y1="109" x2="982" y2="131" stroke="#333333" stroke-width="1.2"/>
+<line x1="982" y1="153" x2="982" y2="175" stroke="#333333" stroke-width="1.2"/>
+<line x1="1088" y1="109" x2="1088" y2="131" stroke="#333333" stroke-width="1.2"/>
+<line x1="1088" y1="153" x2="1088" y2="175" stroke="#333333" stroke-width="1.2"/>
+<line x1="994" y1="98" x2="1076" y2="98" stroke="#C55A11" stroke-width="2.4" stroke-dasharray="6,4"/>
+<line x1="994" y1="142" x2="1076" y2="142" stroke="#C55A11" stroke-width="2.4" stroke-dasharray="6,4"/>
+<text x="1035" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="bold" fill="#C55A11">跨池虚拟桥</text>
+<text x="1035" y="216" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="bold" fill="#275317">57 簇 → 13 簇 (-77.2%)</text>
+<rect x="958" y="256" width="154" height="76" rx="12" ry="12" fill="#F8F9F9" stroke="#7F8C8D" stroke-width="1.7" stroke-dasharray="4,4"/>
+<circle cx="998" cy="288" r="10" fill="#EAECEE" stroke="#7F8C8D"/>
+<circle cx="1034" cy="288" r="10" fill="#EAECEE" stroke="#7F8C8D"/>
+<line x1="1008" y1="288" x2="1024" y2="288" stroke="#7F8C8D"/>
+<text x="1035" y="318" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#555555">良性簇保持隔离 (纯度98.8%)</text>
+</svg>
